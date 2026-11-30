@@ -1,0 +1,6 @@
+{
+  "name": "PRI Travels — Bespoke Sri Lankan Journeys",
+  "description": "Luxury & bespoke Sri Lankan expeditions, private chauffeur-guided tours, colonial tea bungalow stays, and custom island itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
